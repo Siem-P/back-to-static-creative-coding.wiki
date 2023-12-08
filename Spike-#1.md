@@ -15,6 +15,10 @@ Dus ik heb even gelezen op MDN bij [border-radius](https://developer.mozilla.org
 
 <hr>
 
+## Grotesque font
+
+Ik heb gezocht naar fonts die Grotesque waren
+
 ### Schets
 Ik heb een hele simpele schets gemaakt van mijn blobje, hierin heb ik een kleine visual laten zien en bepaalde CSS snufjes die ik nodig heb.
 
@@ -35,6 +39,15 @@ Zoals:
 * border-radius (top-left/right && bottom-left/right
 * transform (rotate)
 
+
+Ik heb een standaard border-radius bepaald voor elke hoek, bij elke hoek heb je de linker en rechterkant van de hoek. Deze kan je aanpassen met bijvoorbeeld:
+
+`border-top-left-radius: 50% 70%;`
+
+Als je twee waardes meegeeft, dan verander je eerst de linkerkant van de top-left en met de tweede waarde de rechterkant van de top-left.
+
+
+In de @keyframes is het mogelijk om de `border-radii (-meervoud voor border-radius)` een nieuwe waarde te geven. Als je dit dan in de keyframe een aantal keer veranderd, dan begint het blobje een beetje te leven.
 
 In de pen is te zien hoe de HTML & CSS er verder uit ziet:
 **https://codepen.io/siem-p/pen/wvNNmog**
