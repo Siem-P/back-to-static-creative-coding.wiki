@@ -62,5 +62,7 @@ In de pen is te zien hoe de HTML & CSS er verder uit ziet:
 
 Als tweede experimentje heb ik een hele complexe SVG animatie in mijn codepen geduwd. Ik kan ook niet goed uitleggen hoe deze werkt. Maar ik vind het wel erg cool!
 
+Generator voor SVG waves
+https://svgwave.in/
 
 ![image](https://github.com/Siem-P/back-to-static-creative-coding/assets/64197688/067f616a-f887-4394-b094-76563925585c)
