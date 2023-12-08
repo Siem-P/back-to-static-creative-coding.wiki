@@ -17,7 +17,9 @@ Dus ik heb even gelezen op MDN bij [border-radius](https://developer.mozilla.org
 
 ## Grotesque font
 
-Ik heb gezocht naar fonts die Grotesque waren
+Ik heb gezocht naar fonts die Grotesque waren en daar kwam ik [Work Sans](https://fonts.google.com/specimen/Work+Sans) tegen. Deze heb ik toegevoegd aan mijn voorbeeld. 
+
+Dit is een google font dus ook ingeladen via HTML <link>.
 
 ### Schets
 Ik heb een hele simpele schets gemaakt van mijn blobje, hierin heb ik een kleine visual laten zien en bepaalde CSS snufjes die ik nodig heb.
