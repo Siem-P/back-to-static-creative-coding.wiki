@@ -10,6 +10,10 @@ Voor spike #1 heb ik het volgende concept gekregen om mee te experimenteren:
 Hier heb ik inspiratie voor gezocht op Pinterest en een [board](https://nl.pinterest.com/siempostmus/creative-coding/) aangemaakt voor alle interessante pins.
 
 
+
+Woensdag 6 december hebben we een kleine tussentijdse presentatie gehouden over de bevindingen.
+
+
 ## Gradient Blob
 
 Ik ben hier mijn eerste ideetje gaan schetsen. Dat was een soort blob met een gradient er in. Ik wist dat hier hele complexe dingen mee kon gaan doen, maar ik wilde het eens proberen met alleen **border-radius**.
