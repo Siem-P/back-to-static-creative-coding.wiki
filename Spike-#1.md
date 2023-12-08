@@ -2,6 +2,9 @@
 
 Voor spike #1 heb ik het volgende concept gekregen om mee te experimenteren:
 
+<img width="965" alt="Screenshot 2023-12-06 at 14 07 22" src="https://github.com/Siem-P/back-to-static-creative-coding/assets/64197688/05985568-f6ef-449c-987a-d59b50dc994b">
+
+
 **Grotesque Abstract Gradient Card**
 
 Hier heb ik inspiratie voor gezocht op Pinterest en een [board](https://nl.pinterest.com/siempostmus/creative-coding/) aangemaakt voor alle interessante pins.
